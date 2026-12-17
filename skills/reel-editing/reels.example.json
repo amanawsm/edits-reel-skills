@@ -1,0 +1,12 @@
+{
+  "temple-reel": {
+    "project": "<Edits project id from listProjects>",
+    "lang": "hi",
+    "texts": [
+      {"id": "<text element id>", "kind": "hook", "text": "105 फीट के\nहनुमान जी", "size": 46, "at": 0, "dur": 3, "pos": [0.5, 0.2]},
+      {"id": "<text element id>", "kind": "tag",  "text": "📍 Place, Town"},
+      {"id": "<text element id>", "kind": "cta",  "text": "कमेंट में लिखें\nजय बजरंग बली", "size": 44}
+    ],
+    "caption_fixes": {"wrong word": "right word"}
+  }
+}

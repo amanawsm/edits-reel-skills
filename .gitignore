@@ -1,0 +1,8 @@
+reels.json
+**/reels.json
+__pycache__/
+.DS_Store
+*.mp4
+*.jpg
+!assets/*.jpg
+.edsid
