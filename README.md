@@ -86,7 +86,7 @@ Real numbers from the first four reels edited this way (Dec 2026): up to **5 s o
 ## 🔁 The self-improving loop
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[Read LESSONS.md] --> B[Edit in Edits<br/>reel-editing]
     B --> C[Check frames<br/>+ loudness]
     C --> D{Feedback, failure<br/>or workaround?}
