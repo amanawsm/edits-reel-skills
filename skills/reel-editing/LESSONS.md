@@ -151,6 +151,8 @@ Format: `### YYYY-MM-DD · area · short title`, then **Problem**, **Cause**, **
 - `exportStatus` can report an older export as complete: match `outputPath` to your file.
 - Edits can't read or write `~/Documents` (sandbox): import from and export to `~/Movies/Edits Import/`.
 
-<!-- lessons:end -->
+### 2026-12-26 · music · Trending song montage
 - **Trending (licensed) song on an outside-made montage.** Read `beatMarkers` of the song, take the cut times from markers and half-markers, put the drop on the `highlights` marker, build the picture, then in Edits: `newProject`, import, `addSongToComposition`, `trimMusicClip` a hair shorter, `slipClip` to the start second, `beatMarkers` again. The markers must land on the cuts within 0.02 s. Exports leave the song out, so hand over the project plus the start second.
 - **Check number plates at full size.** Contact sheets hide them; crop each shot with a vehicle from the finished file and swap the shot if any digits can be read.
+
+<!-- lessons:end -->
