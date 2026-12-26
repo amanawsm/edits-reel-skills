@@ -8,8 +8,8 @@ Format: `### YYYY-MM-DD · area · short title`, then **Problem**, **Cause**, **
 
 ### 2026-12-26 · music · Licensed library song missing from the export
 **Problem:** A famous film song played in the project, but the exported file had no audio track at all.
-**Cause:** Edits leaves licensed songs out of exported files. Songs marked royalty-free do export.
-**Rule:** Before cutting to a song, make a short test export and check it with ffprobe. For a file you will upload, use `listMusicTracks` with `license: "royaltyFree"`. To use a licensed song, export without it and add it in Instagram when posting.
+**Cause:** Not known. It happened with one licensed song; ten other licensed songs exported normally the same day, so it is not a rule for all licensed songs.
+**Rule:** Before cutting to a song, make a short test export and check it with ffprobe. If the song is missing, pick another one, or add it in Instagram when posting.
 
 ### 2026-12-26 · beat · Frame-exact beat montage
 **Problem:** `audioLevels` and `audioOnsets` can't read library songs, and their beat markers don't show where the drop is.
@@ -152,7 +152,7 @@ Format: `### YYYY-MM-DD · area · short title`, then **Problem**, **Cause**, **
 - Edits can't read or write `~/Documents` (sandbox): import from and export to `~/Movies/Edits Import/`.
 
 ### 2026-12-26 · music · Trending song montage
-- **Trending (licensed) song on an outside-made montage.** Read `beatMarkers` of the song, take the cut times from markers and half-markers, put the drop on the `highlights` marker, build the picture, then in Edits: `newProject`, import, `addSongToComposition`, `trimMusicClip` a hair shorter, `slipClip` to the start second, `beatMarkers` again. The markers must land on the cuts within 0.02 s. Exports leave the song out, so hand over the project plus the start second.
+- **Trending (licensed) song on an outside-made montage.** Read `beatMarkers` of the song, take the cut times from markers and half-markers, put the drop on the `highlights` marker, build the picture, then in Edits: `newProject`, import, `addSongToComposition`, `trimMusicClip` a hair shorter, `slipClip` to the start second, `beatMarkers` again. The markers must land on the cuts within 0.02 s. Export and measure the song part of the file. If the beat under the cuts is weak, compare onset strength at small shifts and slip the song (Edits markers can sit off the loud hits).
 - **Check number plates at full size.** Contact sheets hide them; crop each shot with a vehicle from the finished file and swap the shot if any digits can be read.
 
 <!-- lessons:end -->
