@@ -6,6 +6,21 @@ Format: `### YYYY-MM-DD · area · short title`, then **Problem**, **Cause**, **
 
 <!-- lessons:start -->
 
+### 2026-12-26 · music · Licensed library song missing from the export
+**Problem:** A famous film song played in the project, but the exported file had no audio track at all.
+**Cause:** Edits leaves licensed songs out of exported files. Songs marked royalty-free do export.
+**Rule:** Before cutting to a song, make a short test export and check it with ffprobe. For a file you will upload, use `listMusicTracks` with `license: "royaltyFree"`. To use a licensed song, export without it and add it in Instagram when posting.
+
+### 2026-12-26 · beat · Frame-exact beat montage
+**Problem:** `audioLevels` and `audioOnsets` can't read library songs, and their beat markers don't show where the drop is.
+**Cause:** Library songs have no readable source file.
+**Rule:** Test-export the song under any clip, measure beat length and drop from that file, then `slipClip` the song so the drop falls on a chosen beat. Add clips with `atEnd`, `sourceIn` and `sourceOut = in + length x speed`, then `setSpeed`: the cuts land on exact frames. Transitions don't move the cuts.
+
+### 2026-12-26 · text · Title sizes for Baloo Bhaijaan
+**Problem:** A 22 character Hindi line at size 46 with a pill ran off both edges, and two title lines overlapped.
+**Cause:** Sizes were guessed.
+**Rule:** Up to 36 for 22 characters, 68 for 10 characters, 118 for four digits. Keep about 0.115 of the height between a size 46 line and a size 68 line. Check one frame per text before the export.
+
 ### 2026-12-20 · music · YouTube version had no music
 **Problem:** Muting the library song for YouTube leaves B-roll sections empty.
 **Cause:** Library songs are licensed for Meta apps only.
